@@ -38,6 +38,4 @@ InstallPilot est un outil Windows permettant d’automatiser la réinstallation 
 - **[Ajouter une application](ca://s?q=Ajouter_application_InstallPilot)**
 - **[Architecture du code](ca://s?q=Architecture_code_InstallPilot)**
 - **[Traductions (i18n)](ca://s?q=Traductions_i18n_InstallPilot)**
-- **[Créer une release](ca://s?q=Creer_release_InstallPilot)**
-- **[Roadmap](ca://s?q=Roadmap_InstallPilot)**
 
